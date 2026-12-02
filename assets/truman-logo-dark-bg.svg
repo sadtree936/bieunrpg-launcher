@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="3 6 120 120">
+<defs><clipPath id="lo1"><rect x="-40" y="74" width="210" height="96"></rect></clipPath></defs>
+<path d="M103 54 C74 45 20 58 15 80 C10 99 62 95 112 73 C74 84 38 88 36 79 C34 68 64 59 103 54 Z" fill="#3b82f6"></path>
+<path d="M27 30 H109 L96 45 H14 Z" fill="#ffffff"></path>
+<path d="M50 44 H69 V88 L50 102 Z" fill="#ffffff"></path>
+<path d="M103 54 C74 45 20 58 15 80 C10 99 62 95 112 73 C74 84 38 88 36 79 C34 68 64 59 103 54 Z" fill="#3b82f6" clip-path="url(#lo1)"></path>
+</svg>
